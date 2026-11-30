@@ -182,5 +182,5 @@ WARNING: Failed to clear the persisted MSAL token cache during Disconnect-MgGrap
 PS C:\AM-Code\Intune-Inventory> 
 ```
 
-__Note:- Excel report has been generated. Count is pupulated in the console as well__
+__Note:- Excel report has been generated. Count is populated in the console as well__
 
