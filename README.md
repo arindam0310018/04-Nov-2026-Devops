@@ -21,5 +21,5 @@ This Repository contains __All About Devops in Year 2026 & 2027__. List follows 
 | 12. | __Create NSG & Attach 2 Existing VM__ | https://github.com/arindam0310018/04-Nov-2026-Devops/tree/main/12-Create-NSG-Attach-2-Existing-VM-NIC |
 | 13. | __Grafana Dashboard Finops__ | https://github.com/arindam0310018/04-Nov-2026-Devops/tree/main/13-Grafana-Dashboard-Finops |
 | 14. | __Grafana Dashboard End User Device Compliance__ | https://github.com/arindam0310018/04-Nov-2026-Devops/tree/main/14-Grafana-Dashboard-End-User-Device-Compliance |
-| 15. | __Power Automate - Create Entra ID Group__ | https://github.com/arindam0310018/04-Nov-2026-Devops/tree/main/15-Power-Automate-Create-Test-Entra-ID-Group |
+| 15. | __Power Automate - Create Test Entra ID Group__ | https://github.com/arindam0310018/04-Nov-2026-Devops/tree/main/15-Power-Automate-Create-Test-Entra-ID-Group |
 
