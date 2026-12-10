@@ -1,4 +1,4 @@
-# FINOPS GRAFANA DASHBOARD:-
+# GRAFANA DASHBOARD - FINOPS:-
 
 | Reference Screenshot:- |
 | --------- |
