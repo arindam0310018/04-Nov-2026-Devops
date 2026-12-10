@@ -3,8 +3,8 @@ terraform {
   required_version = ">= 1.3.3"
   
   backend "azurerm" {
-    resource_group_name  = "BIL-S_T_TEST_Storage"
-    storage_account_name = "bilstesttfstate"
+    resource_group_name  = "AM_TEST_Storage"
+    storage_account_name = "amtesttfstate"
     container_name       = "tfstate"
     key                  = "MS-Defender-Plans/enabledefenderplans.tfstate"
   }
