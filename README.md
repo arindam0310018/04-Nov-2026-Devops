@@ -18,8 +18,4 @@ This Repository contains __All About Devops in Year 2026 & 2027__. List follows 
 | 9. | __Import Defender Plans__ | https://github.com/arindam0310018/04-Nov-2026-Devops/tree/main/09-Import-Defender-Plans |
 | 10. | __Azure Resource Graph - Microsoft Defender For Cloud - Secure Score__ | https://github.com/arindam0310018/04-Nov-2026-Devops/tree/main/10-Az-Resource-Graph-MDC-Query |
 | 11. | __Deploy VM Eco System__ | https://github.com/arindam0310018/04-Nov-2026-Devops/tree/main/11-Deploy-VM-Ecosystem |
-
-
-
-
-
+| 12. | __Create NSG & Attach 2 Existing VM__ | https://github.com/arindam0310018/04-Nov-2026-Devops/tree/main/12-Create-NSG-Attach-2-Existing-VM-NIC |
