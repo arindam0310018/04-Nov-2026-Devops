@@ -2,4 +2,4 @@
 
 | Reference Screenshot:- |
 | --------- |
-| <img src="/Images/1-Finops.jpg"> |
+| <img src="../Images/1-Finops.jpg"> |
