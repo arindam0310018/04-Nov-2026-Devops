@@ -22,4 +22,6 @@ This Repository contains __All About Devops in Year 2026 & 2027__. List follows 
 | 13. | __Grafana Dashboard Finops__ | https://github.com/arindam0310018/04-Nov-2026-Devops/tree/main/13-Grafana-Dashboard-Finops |
 | 14. | __Grafana Dashboard End User Device Compliance__ | https://github.com/arindam0310018/04-Nov-2026-Devops/tree/main/14-Grafana-Dashboard-End-User-Device-Compliance |
 | 15. | __Power Automate - Create Test Entra ID Group__ | https://github.com/arindam0310018/04-Nov-2026-Devops/tree/main/15-Power-Automate-Create-Test-Entra-ID-Group |
+| 16. | __Power Automate - Add Entra ID Group Membership__ | https://github.com/arindam0310018/04-Nov-2026-Devops/tree/main/16-Power-Automat-Add-Entra-ID-Grp-Membership |
+
 
