@@ -2,4 +2,4 @@
 
 | Reference Screenshot:- |
 | --------- |
-| <img src="/13-Grafana-Dashboard-Finops/Images/1-End-User-Device-Compliance.jpg"> |
+| <img src="/14-Grafana-Dashboard-End-User-Device-Compliance/Images/1-End-User-Device-Compliance.jpg"> |
